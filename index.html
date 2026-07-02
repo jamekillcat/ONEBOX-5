@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartTask - จัดการงานอย่างมีประสิทธิภาพ</title>
+    <style>
+        /* Reset & Base Styles */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #334155;
+            background-color: #ffffff;
+        }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Header */
+        header {
+            background-color: #ffffff;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            position: sticky; top: 0; z-index: 100;
+        }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+        .logo { font-size: 24px; font-weight: bold; color: #2563eb; }
+        .nav-links { list-style: none; display: flex; gap: 20px; }
+        .nav-links a { text-decoration: none; color: #64748b; font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover { color: #2563eb; }
+        
+        /* Hero Section */
+        .hero {
+            padding: 80px 0; text-align: center;
+            background: linear-gradient(135deg, #f0fdf4 0%, #e0f2fe 100%);
+        }
+        .hero h1 { font-size: 42px; color: #0f172a; margin-bottom: 20px; font-weight: 800; line-height: 1.3; }
+        .hero p { font-size: 18px; color: #475569; max-width: 600px; margin: 0 auto 30px auto; }
+        .btn {
+            display: inline-block; background-color: #2563eb; color: #ffffff;
+            padding: 12px 30px; border-radius: 5px; text-decoration: none;
+            font-weight: 600; transition: background-color 0.3s, transform 0.2s;
+        }
+        .btn:hover { background-color: #1d4ed8; transform: translateY(-2px); }
+        
+        /* Features Section */
+        .features { padding: 80px 0; background-color: #ffffff; }
+        .section-title { text-align: center; font-size: 32px; color: #0f172a; margin-bottom: 50px; }
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .feature-card {
+            background-color: #f8fafc; padding: 30px; border-radius: 8px;
+            border: 1px solid #e2e8f0; text-align: center; transition: transform 0.3s;
+        }
+        .feature-card:hover { transform: translateY(-5px); }
+        .feature-icon { font-size: 40px; margin-bottom: 15px; display: inline-block; }
+        .feature-card h3 { font-size: 20px; color: #1e293b; margin-bottom: 12px; }
+        .feature-card p { color: #64748b; font-size: 15px; }
+        
+        /* CTA Section */
+        .cta-section { padding: 60px 0; background-color: #0f172a; color: #ffffff; text-align: center; }
+        .cta-section h2 { font-size: 32px; margin-bottom: 15px; }
+        .cta-section p { color: #94a3b8; margin-bottom: 25px; }
+        .btn-light { background-color: #ffffff; color: #0f172a; }
+        .btn-light:hover { background-color: #f1f5f9; }
+        
+        /* Footer */
+        footer { background-color: #0f172a; color: #64748b; padding: 30px 0; text-align: center; border-top: 1px solid #1e293b; font-size: 14px; }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav { flex-direction: column; gap: 15px; }
+            .hero h1 { font-size: 32px; }
+            .hero p { font-size: 16px; }
+            .feature-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">SmartTask</div>
+                <ul class="nav-links">
+                    <li><a href="#features">ฟีเจอร์</a></li>
+                    <li><a href="#contact">ติดต่อเรา</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>จัดการงานของทีมคุณ<br>ให้ง่ายและรวดเร็วกว่าเดิม</h1>
+            <p>SmartTask ช่วยให้คุณวางแผน ติดตาม และส่งมอบงานได้อย่างมืออาชีพ เพิ่มประสิทธิภาพในการทำงานร่วมกันภายในองค์กรอย่างไร้รอยต่อ</p>
+            <a href="#" class="btn">เริ่มต้นใช้งานฟรี</a>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">ฟีเจอร์เด่นที่ช่วยตอบโจทย์คุณ</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>ติดตามงานแบบ Real-time</h3>
+                    <p>อัปเดตสถานะงานของทุกคนในทีมได้ทันที ไม่พลาดทุกความเคลื่อนไหวและกำหนดส่ง</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>ทำงานร่วมกันง่ายขึ้น</h3>
+                    <p>แสดงความคิดเห็น แนบไฟล์ และมอบหมายงานให้เพื่อนร่วมทีมได้ในที่เดียว</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>รายงานผลอัจฉริยะ</h3>
+                    <p>วิเคราะห์ประสิทธิภาพการทำงานของทีมด้วยกราฟและรายงานที่เข้าใจง่าย</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="cta-section">
+        <div class="container">
+            <h2>พร้อมที่จะยกระดับทีมของคุณแล้วหรือยัง?</h2>
+            <p>สมัครสมาชิกวันนี้ รับสิทธิ์ทดลองใช้งานฟีเจอร์พรีเมียมฟรี 14 วัน</p>
+            <a href="#" class="btn btn-light">สร้างบัญชีผู้ใช้เลย</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 SmartTask Inc. สงวนลิขสิทธิ์ทั้งหมด</p>
+        </div>
+    </footer>
+</body>
+</html>
